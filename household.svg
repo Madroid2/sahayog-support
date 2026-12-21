@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 548" fill="none">
+  <defs>
+    <clipPath id="window"><path d="M56 462V236a242 220 0 0 1 484 0v226Z"/></clipPath>
+    <pattern id="basket" width="24" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 11h24M12 0v11M0 11v11" stroke="#C48443" stroke-width="1.5" opacity=".55"/>
+    </pattern>
+    <path id="leaf" d="M0 0Q-25-6-21-46Q8-31 0 0"/>
+  </defs>
+  <g clip-path="url(#window)">
+    <path fill="#CFE9DD" d="M20 0h564v480H20z"/>
+    <circle cx="376" cy="111" r="52" fill="#F9C759"/>
+    <path d="M85 199h156m-39-55h108m53 19h174" stroke="#FFFCED" stroke-width="14" stroke-linecap="round"/>
+    <path d="M40 266Q224 150 370 267T600 240V474H40" fill="#ABD6C0"/>
+    <path d="M180 31v331M435 34v350M40 248h529" stroke="#FFFCF5" stroke-width="10"/>
+    <path d="m291 76 9 10 16-9m-70 40 10 8 12-10" stroke="#357763" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <ellipse cx="310" cy="496" rx="289" ry="31" fill="#DFEBE0"/>
+  <path d="M82 372h456v118H82Z" fill="#E4A84F"/>
+  <path d="M72 360h476q17 0 17 17t-17 17H72q-17 0-17-17t17-17Z" fill="#F7CA78"/>
+  <path d="M146 398v77m328-77v77M95 448h430" stroke="#C98943" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+  <rect x="123" y="426" width="161" height="44" rx="12" fill="#1C6553"/>
+  <rect x="137" y="415" width="141" height="26" rx="10" fill="#92CFAB"/>
+  <rect x="126" y="400" width="131" height="24" rx="10" fill="#FCE5AE"/>
+  <path d="M140 411h89m-75 18h105m-118 26h119" stroke="#FFFCED" stroke-width="3.5" stroke-linecap="round" opacity=".75"/>
+  <path d="M93 295l16-10 11-27q5-11 17-11h20q11 0 17 10l13 27 15 11v56q0 12-12 12h-85q-12 0-12-12Z" fill="#26745E"/>
+  <path d="M130 247v-26q0-12 12-12h43l12 10h-18l-5 8h-18v20" fill="#144D43"/>
+  <path d="M105 306h86v24h-86z" fill="#8CCCB1"/>
+  <path d="M99 270l-10-12m-7 32-16-3m135-45 12-10" stroke="#FFF8D6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M321 296q-13-57 17-65 30-7 40 59m6 11q-5-48 18-51 26-4 30 48" stroke="#2B6D58" stroke-width="7" stroke-linecap="round"/>
+  <path d="M299 281q-10-26 8-42 20-9 37 15 4-33 22-35 22 1 26 44 14-29 31-23 23 14 8 50Z" fill="#4B9673"/>
+  <path d="M363 272q-10-28 5-49m-28 51-22-20m75 21 20-19" stroke="#ABD6A2" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="335" cy="285" r="24" fill="#EC7B45"/>
+  <circle cx="375" cy="276" r="22" fill="#F6C65D"/>
+  <circle cx="407" cy="288" r="25" fill="#D95C36"/>
+  <path d="M290 291h163l-18 60q-3 10-14 10H322q-11 0-14-10Z" fill="#F5CD83"/>
+  <path d="M290 291h163l-18 60q-3 10-14 10H322q-11 0-14-10Z" fill="url(#basket)"/>
+  <rect x="283" y="284" width="177" height="15" rx="7.5" fill="#FFF1C9"/>
+  <path d="M303 416h139l-11 54H314Z" fill="#FFECB9"/>
+  <rect x="298" y="409" width="149" height="13" rx="6.5" fill="#FFF8DA"/>
+  <path d="M355 435h36" stroke="#C78B48" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(537 447)">
+    <path d="M0 13Q-18-96 31-173M-1 2q-10-69-62-99M0-11q5-45 42-71" stroke="#225946" stroke-width="5"/>
+    <g fill="#21705B"><use href="#leaf" transform="translate(-19 -45) rotate(-35) scale(1.7)"/><use href="#leaf" transform="translate(1 -64) rotate(34) scale(1.5)"/><use href="#leaf" transform="translate(6 -102) rotate(-2) scale(1.65)"/><use href="#leaf" transform="translate(20 -142) rotate(57) scale(1.32)"/></g>
+    <g fill="#579976"><use href="#leaf" transform="translate(16 -55) rotate(85) scale(1.25)"/><use href="#leaf" transform="translate(-3 -14) rotate(-41) scale(1.32)"/><use href="#leaf" transform="translate(3 -87) rotate(92) scale(1.45)"/></g>
+    <path d="M-50-10h94L29 58h-63Z" fill="#F9DB92"/><rect x="-52" y="-17" width="100" height="16" rx="5" fill="#FFF0C9"/>
+  </g>
+</svg>
